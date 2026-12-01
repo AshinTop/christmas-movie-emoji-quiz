@@ -1,1 +1,1 @@
-{"name":"christmas-movie-emoji-quiz","private":true,"version":"2.0.0","type":"module","scripts":{"dev":"vite","build":"node scripts/build.mjs","preview":"vite preview"},"devDependencies":{"vite":"^6.2.0"}}
+{"name":"christmas-movie-emoji-quiz","private":true,"version":"2.1.0","type":"module","scripts":{"dev":"vite","build":"node scripts/build.mjs","preview":"vite preview"},"devDependencies":{"vite":"^6.2.0"}}

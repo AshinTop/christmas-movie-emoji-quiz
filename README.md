@@ -2,7 +2,7 @@
 
 **[Play on Crazy3D](https://crazy3d.org/christmas-movie-emoji)** · [中文介绍](#中文介绍) · [Direct game](https://christmas-movie-emoji.crazy3d.org/) · [Christmas Pictionary](https://crazy3d.org/christmas-pictionary)
 
-Decode emoji clues, guess a holiday movie and enjoy a festive cinema night. The game contains the original 105 movie clues, accepted aliases, English and Chinese interfaces, and two ways to play. No account or AI API key is needed.
+Decode emoji clues, guess a holiday movie and enjoy a festive cinema night. The game contains 200 movie and holiday-special clues, accepted aliases, English and Chinese interfaces, and two ways to play. No account or AI API key is needed.
 
 ## How to play
 
@@ -11,6 +11,10 @@ Decode emoji clues, guess a holiday movie and enjoy a festive cinema night. The 
 - Both modes show feedback, streaks, accuracy and an answer review. Finish early to see your results, or replay for a new round.
 
 Matching normalizes Unicode compatibility characters, case, whitespace and punctuation, then compares against the official titles and accepted aliases. It is not arbitrary typo correction. Nicknames are optional. Local high scores retain each nickname's best timed-round score in the same browser; there is no online or cross-device leaderboard. Result and leaderboard cards can be saved as PNG images; sharing uses the browser's native share or clipboard when supported.
+
+## Question bank (v2.1.0)
+
+The 200 questions include 44 easy, 99 medium and 57 hard clues. The 95 additions cover holiday animation and specials, classic cinema, newer festive releases, family comedies and international holiday romances. English titles are used alongside Chinese display titles and aliases; Chinese names may vary by region, and less widely distributed titles may use descriptive translations. Ambiguous aliases shared by different films are excluded. Both modes use the same bank; existing local scores remain compatible. Film references consulted include [Netflix holiday titles](https://www.netflix.com/browse/genre/107093), [Netflix 2025 holiday guide](https://www.netflix.com/tudum/features/holiday-watch-guide) and [Christmas film list](https://en.wikipedia.org/wiki/List_of_Christmas_films).
 
 ## Window fit and accessibility
 
@@ -32,7 +36,7 @@ npm run preview
 - `index.html`: application entry, metadata and existing GA tag.
 - `quiz.css`: adaptive portrait, landscape and short-frame layouts.
 - `quiz.js`: game state, timer, scoring, localization and UI.
-- `services/questionBank.js`: the original question bank, including aliases and difficulty.
+- `services/questionBank.js`: the expanded 200-question bank, including aliases and difficulty.
 - `scripts/build.mjs`: validated static production output.
 - `test-browser.py`: browser regression across frame sizes and languages.
 
@@ -42,7 +46,7 @@ To run browser tests, install Python Playwright, install Chromium (or use a syst
 
 **[在 Crazy3D 玩圣诞电影 Emoji 猜谜](https://crazy3d.org/christmas-movie-emoji)**
 
-观察表情符号，猜出它代表的电影。原有 105 条电影线索和中英文答案保留，新增休闲练习模式，适合手机、家庭聚会和独立挑战。
+观察表情符号，猜出它代表的电影。现有 200 道电影及节日特辑题目，支持中英文答案和休闲练习模式，适合手机、家庭聚会和独立挑战。
 
 - **5 分钟挑战**：输入中英文片名，答对得 1 分，答错或跳过不得分。整局 300 秒倒计时；反馈期间计时继续。
 - **休闲练习**：每局 10 道选择题，难度由易到难，不限时，也不计入排行榜。
