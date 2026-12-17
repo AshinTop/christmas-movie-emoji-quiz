@@ -1,6 +1,8 @@
 # Christmas Movie Emoji Quiz | 圣诞电影 Emoji 猜谜
 
-**[Play on Crazy3D](https://crazy3d.org/christmas-movie-emoji)** · [中文介绍](#中文介绍) · [Direct game](https://christmas-movie-emoji.crazy3d.org/) · [Christmas Pictionary](https://crazy3d.org/christmas-pictionary)
+**Embed URL:** [https://crazy3d.org/embed/christmas-movie-emoji/](https://crazy3d.org/embed/christmas-movie-emoji/). Use this URL as the iframe source.
+
+**[Play on Crazy3D](https://crazy3d.org/christmas-movie-emoji)** · [中文介绍](#中文介绍) · [Direct game](https://crazy3d.org/embed/christmas-movie-emoji/) · [Christmas Pictionary](https://crazy3d.org/christmas-pictionary)
 
 Decode emoji clues, guess a holiday movie and enjoy a festive cinema night. The game contains 200 movie and holiday-special clues, accepted aliases, English and Chinese interfaces, and two ways to play. No account or AI API key is needed.
 
@@ -54,7 +56,7 @@ To run browser tests, install Python Playwright, install Chromium (or use a syst
 - 无需注册，昵称选填。排行榜仅保存在当前浏览器。成绩卡和榜单支持 PNG 下载，分享能力取决于浏览器。
 - 宽屏采用左右布局，窄屏采用上下布局；针对 Crazy3D 手机游戏框的 300–460px 高度另有紧凑模式。规则、排行榜和回顾均通过独立弹窗查看。
 
-游戏分享链接使用 Crazy3D 玩家页 `https://crazy3d.org/christmas-movie-emoji`，嵌入地址继续使用 `https://christmas-movie-emoji.crazy3d.org/`。
+游戏分享链接使用 Crazy3D 玩家页 `https://crazy3d.org/christmas-movie-emoji`，嵌入地址继续使用 `https://crazy3d.org/embed/christmas-movie-emoji/`。
 
 ## Credits and licensing
 
